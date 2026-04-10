@@ -22,7 +22,16 @@
       "Bash(npm install:*)",
       "Bash(npx tsc:*)",
       "mcp__Claude_Preview__preview_start",
-      "Bash(npm run:*)"
+      "Bash(npm run:*)",
+      "Bash(cmd.exe /c \"where gh\")",
+      "Bash(cmd.exe /c \"gh --version\")",
+      "WebFetch(domain:college-master-rho.vercel.app)",
+      "Bash(curl -s \"https://college-master-rho.vercel.app/\")",
+      "Bash(curl -sL -o /tmp/cm.html \"https://college-master-rho.vercel.app/\")",
+      "Read(//tmp/**)",
+      "Bash(powershell.exe -Command \"Invoke-WebRequest -Uri 'https://college-master-rho.vercel.app/' -UseBasicParsing | Select-Object -ExpandProperty Content\")",
+      "Bash(powershell.exe -Command \"\\(Invoke-WebRequest -Uri 'https://college-master-rho.vercel.app/subjects' -UseBasicParsing\\).StatusCode\")",
+      "Bash(powershell.exe -Command \"\\(Invoke-WebRequest -Uri 'https://college-master-rho.vercel.app/subject/francais' -UseBasicParsing\\).StatusCode\")"
     ]
   }
 }
